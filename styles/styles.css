@@ -6,7 +6,11 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    margin: 0px 200px;
+    margin: 0px 150px;
+}
+
+.secondary-bg {
+    background: rgba(255, 248, 243, 1);
 }
 
 .btn {
@@ -18,6 +22,26 @@
     border: none;
 }
 
+.btn-c{
+    border-radius: 5px;
+    background-color: rgba(255, 248, 243, 1);
+    font-weight: bold;
+    color: rgba(253, 110, 10, 1);
+    padding: 18px 35px;
+    border: rgba(253, 110, 10, 1) solid 2px ;
+}
+
+.btn-f{
+    border-radius: 5px;
+    background-color: rgba(253, 110, 10, 1);
+    font-weight: bold;
+    color: white;
+    padding: 18px 35px;
+    border: none;
+    width: 130px;
+}
+
+ 
 #nav ul {
     display: flex;
     align-items: center;
@@ -46,7 +70,253 @@
     font-family: Open Sans;
     font-size: 38px;
     font-weight: 800;
-    line-height: 61px;
+    line-height: 51px;
+    letter-spacing: 0%;
+}
+
+/* header background */
+.header {
+    background-image: url('../images/developer.png'), url("../images/header_bg.png");
+    background-repeat: no-repeat;
+    background-position: top left, bottom right;
+    /* height: 518px; 
+    width: 1036px; */
+}
+
+/* barnner styles */
+
+.barnner {
+    display: flex;
+    justify-content: space-between;
+    margin: 0px 35px 0px 150px;
+}
+
+.barnnrt-content {
+    max-width: 580px;
+}
+
+.barnner-greeting {
+    font-family: Open Sans;
+    font-size: 38px;
+    font-weight: 600;
+    line-height: 51px;
+    letter-spacing: 0%;
+}
+
+.barnner-title {
+    color: rgba(24, 24, 24, 1);
+    font-family: Open Sans;
+    font-size: 55px;
+    font-weight: 700;
+    line-height: 98px;
+    letter-spacing: 0%;
+}
+
+.barnner-profile-pic {
+    width: 490px;
+}
+
+main {
+    max-width: 1000px;
+    margin: 0px auto;
+}
+
+.about {
+    border: 10px;
+    padding: 130px 150px;
+    text-align: center;
+    margin-top: 130px;
+}
+
+.about-discription {
+    font-weight: 600;
+}
+
+.about-items {
+    display: flex;
+    justify-content: space-around;
+}
+
+.main {
+    margin-top: 800px;
+    margin-bottom: 130px;
+}
+
+.skill-title {
+    color: rgba(24, 24, 24, 1);
+    font-family: Open Sans;
+    font-size: 35px;
+    font-weight: 700;
+    line-height: 48px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.skill-discription {
+    color: rgba(117, 117, 117, 1);
+    font-family: Open Sans;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.skills .skill-items {
+    display: flex;
+    gap: 20px;
+    box-shadow: 0px 6px 50px 0px rgba(0, 0, 0, 0.06);
+}
+
+.Resume-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+
+.skill-discriptions {
+    color: rgba(117, 117, 117, 1);
+
+    font-family: Open Sans;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 28px;
     letter-spacing: 0%;
     text-align: left;
+    margin-bottom: 20px;
+}
+
+.resume-title {
+    color: rgba(24, 24, 24, 1);
+    margin: 20px;
+    font-family: Open Sans;
+    font-size: 35px;
+    font-weight: 700;
+    line-height: 48px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.edu {
+    color: rgba(71, 71, 71, 1);
+
+    font-family: Open Sans;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 41px;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+.edu-title {
+    color: rgba(71, 71, 71, 1);
+
+    font-family: Open Sans;
+    font-size: 25px;
+    font-weight: 700;
+    line-height: 34px;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+.edu-sub-title {
+    color: rgba(117, 117, 117, 1);
+
+    font-family: Open Sans;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 27px;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+.edu-discription {
+    color: rgba(117, 117, 117, 1);
+
+    font-family: Open Sans;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 28px;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+/* resume */
+.Resume-content {
+    display: flex;
+    justify-content: space-between;
+}
+
+.btn-holder {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.connect {
+    color: rgba(24, 24, 24, 1);
+
+    font-family: Open Sans;
+    font-size: 35px;
+    font-weight: 700;
+    line-height: 48px;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+.footer-discription {
+    color: rgba(71, 71, 71, 1);
+
+    font-family: Open Sans;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 28px;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+.footer {
+    /* Rectangle 14 */
+    width: 1360px;
+    height: 500px;
+    display: flex;
+    align-items:baseline;
+    gap: 50px;
+    padding: 100px 150px;
+    background-color: rgba(255, 248, 243, 1);
+}
+
+.footer-right{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.massage {
+    font-weight: bold;
+    font-size: 35px;
+    
+}
+
+.form-sec {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+
+
+.footer-didcription {
+    color: rgba(71, 71, 71, 1);
+
+    font-family: Open Sans;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 28px;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+.footer-bg {
+    background-color: rgba(255, 248, 243, 1);
 }
